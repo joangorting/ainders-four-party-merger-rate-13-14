@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
-Independent exact verification of Crown Jewel 1:
-Four-party entanglement indistinguishable under every proper grouping (13/14 rate).
+Exact tensor checks and numerical tests for Crown Jewel 1.
+Four-party tensors indistinguishable under every proper grouping have limiting
+asymptotic conversion rate 13/14.
 
 Verifies:
 1. Exact sparse tensor construction of U_q, V_q and asymmetric U'_q, V'_q for q = 2, 3.
@@ -12,8 +13,8 @@ Verifies:
    trace checks tr(G) and tr(G^2) in arbitrary-precision integer/Fraction arithmetic.
 4. Party-permutation symmetry check over all 24 permutations in S_4 for both
    (U_q, V_q) and asymmetric (U'_q, V'_q).
-5. Finite-q spectral separation under Theorem 1.1 on the 3x4 rectangle (W(S) = 7),
-   convergence to 13/14 as q -> infinity, and negative controls.
+5. Numerical examples of the rectangle bounds (W(S) = 7), grid and tree tests,
+   and exact rational negative controls. Lean proves the limiting rates.
 """
 
 from __future__ import annotations
@@ -664,7 +665,7 @@ def main() -> None:
 
     out_path = out_dir / "verification_results.json"
     out_path.write_text(json.dumps(results, indent=2) + "\n")
-    print(f"Wrote {out_path}")
+    print(f"Wrote {out_path.name}")
 
 
 if __name__ == "__main__":

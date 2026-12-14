@@ -1,13 +1,13 @@
 # Four-party tensors indistinguishable under every proper grouping have limiting asymptotic conversion rate \(13/14\)
 
 **Ainders Math Lab** — Anders Houlberg, with Joan, Astra, Anton & Gemini (`ainders.dk`)  
-**Version 1.0.0 — 14 December 2026**
+**Version 1.1.0 — 14 December 2026**
 
 ## Abstract
 
-We construct two explicit families of four-party pure states with identical complete Schmidt spectra across every bipartition. More strongly, the states become exactly equivalent by local basis permutations whenever any two parties are merged. Nevertheless, with the four parties kept separate, neither state can be converted into the other at unit asymptotic restriction rate.
+We construct two explicit families of four-party tensors. Over \(\mathbb C\), their associated pure states have identical complete Schmidt spectra across every bipartition. Over every field, the tensors become exactly equivalent by local basis permutations whenever any two parties are merged. Nevertheless, with the four parties kept separate, neither tensor can be converted into the other at unit asymptotic restriction rate.
 
-Over every field, the two directional conversion rates converge to \(13/14\). In fact, for every integer \(q\geq2\), both rates lie strictly between \(13/14\) and \(1\), and their excess above \(13/14\) is of order \(1/\log q\). A symmetry-breaking construction retains these properties while eliminating equivalence under every permutation of the four parties.
+With fixed party labels, the two directional conversion rates over every field converge to \(13/14\). In fact, for every integer \(q\geq2\), both rates lie strictly between \(13/14\) and \(1\), and their excess above \(13/14\) is of order \(1/\log q\). A symmetry-breaking construction retains these properties while eliminating equivalence under every permutation of the four parties.
 
 The proof combines the geometry of Strassen's asymptotic spectrum with a four-point inequality for perfect matchings in CAT(0) spaces. A Euclidean \(3\times4\) rectangle supplies the asymptotically optimal obstruction. An additional finite-dimensional inequality controls the direct-sum contributions uniformly over the entire spectrum.
 
@@ -83,7 +83,7 @@ E_{ij}(q)=\sum_{\ell=1}^{q}e_\ell^{(i)}\otimes e_\ell^{(j)}
 
 with one-dimensional factors at the other parties.
 
-Over \(\mathbb C\), its normalized version is a maximally entangled pair of local dimension \(q\).
+Over \(\mathbb C\), its normalized version is a maximally entangled pair of local dimension \(q\). For coincident endpoints, \(E_{ii}(q)\) denotes the same sum with both factors grouped at \(i\), a nonzero local vector.
 
 ### 2.2. Conversion rates
 
@@ -674,7 +674,7 @@ We use their consequence in the following form.
 
 #### Theorem 4.3. Spectral curvature input
 
-For any field \(k\) and any spectral point \(F\) on the full semiring of tensors on a finite party set, the metric quotient of its wire pseudometric embeds isometrically into a CAT(0) space.
+For any field \(k\) and any spectral point \(F\) on the full semiring of tensors on a finite set of at least two parties, the metric quotient of its wire pseudometric embeds isometrically into a CAT(0) space.
 
 **Justification of applicability.**
 
@@ -726,7 +726,7 @@ We require care concerning the distinction between asymptotic restriction and or
 
 ### Theorem 5.1. Strassen duality
 
-For tensors \(S,T\) over a fixed field and fixed party set, the following are equivalent.
+For tensors \(S,T\) over a fixed field and a fixed finite set of at least two parties, the following are equivalent.
 
 1. There exist positive integers \(h_n\) with \(\log h_n=o(n)\) such that
 
@@ -744,7 +744,7 @@ For tensors \(S,T\) over a fixed field and fixed party set, the following are eq
 
 This is Strassen's asymptotic spectrum theorem. We use the semiring formulation of Wigderson and Zuiddam, [*Asymptotic spectra: theory, applications, and extensions*, Definition 3.1 and Theorem 3.22](https://www.math.ias.edu/~avi/PUBLICATIONS/Wigderson_Zuiddam_Final_2025.pdf#page=39).
 
-The hypotheses hold here. The restriction preorder is compatible with direct sums and products, the integer tensors are ordered by their integer values, and every nonzero tensor lies between \(1\) and a finite integer given by its rank.
+Apply the cited formulation to nonzero tensors. Restriction is compatible with direct sums and products, flattening ranks order the diagonal tensors by their dimensions, and each nonzero tensor lies between \(1\) and its rank. The spectral points extend by \(F(0)=0\), and the cases with a zero tensor follow directly. An arbitrary positive overhead \(h_n\) can be rounded up to \(2^{\lceil\log_2 h_n\rceil}\) without changing the subexponential growth condition.
 
 ### Proposition 5.2. Rate formula for the present construction
 
@@ -925,7 +925,7 @@ This is also the four-point consequence established in the pinned [`curvature.te
 
 ### 6.2. Ptolemy's inequality
 
-The Ptolemy property of CAT(0) spaces is classical; see Foertsch, Lytchak and Schroeder, [*Non-positive curvature and the Ptolemy inequality*, Theorem 1.3](https://arxiv.org/abs/0705.1042). Its application to CAT(0) wire metrics in Strassen's asymptotic spectrum (together with negative type) was developed by Zhou, [*Asymptotic Spectral Geometry and the Complexity of Tensors*, Definition 2.47](https://arxiv.org/abs/2611.38525) (v3, December 7, 2026).
+The Ptolemy property of CAT(0) spaces is classical. See Foertsch, Lytchak and Schroeder, [*Non-positive curvature and the Ptolemy inequality*, Theorem 1.3](https://arxiv.org/abs/0705.1042). Zhou applies this property to wire metrics and uses negative type on subsets of at most six sites. See [*Asymptotic Spectral Geometry and the Complexity of Tensors*, Definition 2.47 and Lemma 2.48](https://arxiv.org/html/2611.38525v3) (v3, December 7, 2026).
 
 For completeness, we derive the required direction.
 
@@ -2321,7 +2321,7 @@ Orthogonality of the words gives
 \gamma_n.
 \]
 
-Discarding the final \(n-m_n\) flags cannot decrease fidelity (by monotonicity of fidelity under partial trace; alternatively, measuring the final \(n-m_n\) flags locally in the \(\mathbb Z_3\) Fourier basis with a conditional phase correction at one party disentangles the surplus \(|\mathrm{GHZ}_3\rangle\) factors while keeping the post-measurement output pure on the good branch).
+Discarding the final \(n-m_n\) flags in both states cannot decrease fidelity. The partial trace of the ideal state is the pure target, so the good branch has squared fidelity at least \(\gamma_n\) with that target.
 
 On the bad outcome, the parties output an arbitrary fixed product state in the target format. This makes the complete protocol deterministic.
 
@@ -2510,7 +2510,7 @@ Our four-party construction imposes an additional level of indistinguishability 
 
 Recent developments already use CAT(0) and Ptolemaic inequalities in graph-tensor asymptotic rank.
 
-Zhou develops asymptotic spectral geometry over arbitrary fields—including the Ptolemaic and negative-type properties of CAT(0) wire metrics, real-tree spectral hulls, fractional matching capacities, and asymptotic rank and circuit-size bounds for graph tensors—in [*Asymptotic Spectral Geometry and the Complexity of Tensors*](https://arxiv.org/abs/2611.38525) (v3, December 7, 2026). We do not claim the Ptolemaic property of CAT(0) spectral metrics as new; Theorem 6.1 records the elementary four-point matching corollary needed for our cyclic direct-sum construction.
+Zhou develops asymptotic spectral geometry over arbitrary fields—including Ptolemy’s inequality for CAT(0) wire metrics and negative type on subsets of at most six sites, real-tree spectral hulls, fractional matching capacities, and asymptotic rank and circuit-size bounds for graph tensors—in [*Asymptotic Spectral Geometry and the Complexity of Tensors*](https://arxiv.org/abs/2611.38525v3) (v3, December 7, 2026). We do not claim the Ptolemaic property of CAT(0) spectral metrics as new; Theorem 6.1 records the elementary four-point matching corollary needed for our cyclic direct-sum construction.
 
 Wang, Cao, Li and Gao study weighted graph tensors and their restrictions to at most three blocks in [*Three-Block Bounds for the Asymptotic Rank of Weighted Graph Tensors*](https://arxiv.org/abs/2611.37796).
 
@@ -2633,10 +2633,10 @@ There is no separate `spectra.tex` in this pinned manuscript directory. The rele
 | Curvature theorem applies only to selected spectral points | Every spectral point induces a spectral space after quotienting zero distances. The geodesic extension preserves prices. | Resolved |
 | Curvature requires a complete geodesic starting configuration | The extension theorem supplies such a space. | Resolved |
 | Algebraic closure required | The spectral-space and curvature statements use arbitrary fields. Algebraic closure enters a separate geometric-closure result unused here. | Resolved |
-| Positive characteristic invalidates the wire construction | All restrictions use basis maps and equality contractions valid over every field. | Resolved |
+| Positive characteristic invalidates the wire construction | The explicit wire restrictions use basis maps and equality contractions valid over every field. The spectral comparison theorem also holds over every field. | Resolved |
 | Characteristic two invalidates the alternating polynomial | Its evaluation occurs in the real-valued asymptotic spectrum. The tensor construction uses direct sums with positive multiplicities. | Resolved |
 | A spectral value could vanish | Every nonzero tensor restricts to \(1\). | Resolved |
-| A target logarithm could vanish | Every constructed tensor restricts to \(\Delta(3)\). | Resolved |
+| A target logarithm could vanish | Each of \(U_q,V_q,U'_q,V'_q\) restricts to \(\Delta(3)\). | Resolved |
 | Distinct sites may have zero distance | The metric quotient handles this case, and the matching inequality allows repeated points. | Resolved |
 | Matching scale \(c\) could approach zero | The spanning-star inequalities give \(c\geq2/3\). | Resolved |
 | The finite direct sum contributes an uncontrolled \(\log3\) error | Theorem 7.4 proves \(P^{14}\geq\Lambda Q^{13}\) uniformly. | Resolved |
@@ -2656,7 +2656,7 @@ There is no separate `spectra.tex` in this pinned manuscript directory. The rele
 
 ## A.3. Independent finite-dimensional checks
 
-Sparse tensor supports were constructed directly for \(q=2,3,4\).
+In a separate check beyond the bundled Python replay, sparse tensor supports were constructed directly for \(q=2,3,4\).
 
 For each block, six independent labels were enumerated. The local coordinates were formed by concatenating the three incident wire labels with the local summand flag.
 
@@ -2706,19 +2706,53 @@ All checks passed.
 
 These computations supplement the general proofs. They are unnecessary for their validity.
 
-## A.4. Machine-checked Lean 4.34.1 formalization (end-to-end operational `OAI` lower bound) and reproducible verification
+## A.4. Machine-checked Lean 4.34.1 formalization and reproducible verification
 
-The algebraic, geometric, combinatorial, and operational lower-bound core of this paper is accompanied by six Lean 4 (`leanprover/lean4:v4.34.1`, Mathlib `v4.34.1`) modules (**67 Lean 4.34.1 axiom receipts: 65 new kernel-verified declarations plus 2 upstream `OAI` axiom checks**, zero errors, zero warnings, zero `sorry`, exclusively `[propext, Classical.choice, Quot.sound]`) and a zero-dependency Python exact-arithmetic verification suite (`verify_crown_jewel_1.py`), independently verified across two hosts.
+All 13 release modules compile with warnings treated as errors under `leanprover/lean4:v4.34.1` and Mathlib `v4.34.1`. The combined file `lean_v110_unconditional.stdout` records 97 distinct `#print axioms` checks. The only reported axioms are `propext`, `Classical.choice` and `Quot.sound`.
+
+| Lean modules | Local theorems checked | Upstream checks | Total |
+|---|---:|---:|---:|
+| `CrownJewel1` | 34 | 0 | 34 |
+| `CrownJewel1OAIBridge` | 6 | 2 | 8 |
+| `Rate`, `CJ1Rate`, `Blocks`, `Statement` | 25 | 0 | 25 |
+| `SiteBridge`, `Rectangle`, `Upper`, `Gap`, `Threshold`, `SharpTarget` | 28 | 0 | 28 |
+| `UnconditionalUpperClose` | 1 | 1 | 2 |
+| **Total** | **94** | **3** | **97** |
 
 - **End-to-End Operational `OAI` Tensor-Rate Formalization (`Rate.lean`, `CJ1Rate.lean`, `Blocks.lean`, `Statement.lean` — 25 declarations checked in `lean_operational.stdout`):** Imports OpenAI's pinned `OAI` Lean repository (`0a7d702ba75db81ba09de7600adeefcd637588c1`) directly and proves, over **every field \(k\)** and **every integer \(q \geq 2\)** with **zero assumed price caps and zero assumed CAT(0)/Ptolemy hypotheses**:
-  - Proposition 5.2 (`ExactRate.prop_5_2`): ordinary exact restriction rate (Eq. 2.1, no ancillary diagonal) equals the infimum of spectral log-ratios whenever source and target supply a binary diagonal, using `OAI`'s `tensor_strict_spectral_comparison` and eliminating ancillary diagonals via constant supply overhead;
-  - Concrete `OAI` tensor construction (`CJ1Rate.lean`): constructs \(U_q, V_q, U'_q, V'_q\) directly from `OAI` wires (`E_AB(2)E_BC(3)E_CD(5)` chain), proves the \(3q^6\) and \(2 \leq F(C_{\mathrm{asym}}) \leq 30\) bounds, and proves **Corollary 7.5 (both Eqs. 7.19 and 7.20 in all four directions)** for the exact operational supremum (Eq. 2.1);
+  - Proposition 5.2 (`ExactRate.prop_5_2`): ordinary exact restriction rate (Eq. 2.1, no ancillary diagonal) equals the attained minimum of spectral log-ratios whenever source and target supply a binary diagonal, using `OAI`'s `tensor_strict_spectral_comparison` and eliminating ancillary diagonals via constant supply overhead;
+  - Concrete `OAI` tensor construction (`CJ1Rate.lean`): constructs \(U_q, V_q, U'_q, V'_q\) directly from `OAI` wires (`E_AB(2)E_BC(3)E_CD(5)` chain), proves the \(3q^6\) price cap and \(2 \leq F(C_{\mathrm{asym}}) \leq 30\) bounds, and proves **Corollary 7.5 (both Eqs. 7.19 and 7.20 in all four directions)** for the exact operational supremum (Eq. 2.1);
   - Independent definitional statement check (`Statement.lean`, `RateTarget.equations_7_19_and_7_20`): independently restates Eqs. (2.1)–(2.6) and (7.19)–(7.20) using only upstream `OAI` tensor operations and requires definitional type equality with `CJ1Rate.corollary_7_5 k q hq` (6/6 statement-mutation negative controls rejected by type mismatch);
   - Eventual block-restriction theorem (`Blocks.lean`, `CJ1Rate.simultaneous`, `CJ1Rate.strict_lower_2_8`): proves the strict lower half of Eq. (2.8) and shows that for every fixed field \(k\) and \(q \geq 2\), there exists a common \(N\) such that \(S^{14n} \geq T^{13n+1}\) holds simultaneously in all four directions for all \(n \geq N\).
-- **Direct `OAI` CAT(0) Bridge (`CrownJewel1OAIBridge.lean` — 8 declarations checked in `lean_oai_bridge.stdout`):** Verifies `#print axioms` on `OAI.Computability.VPVNP.WireTensor.SpectralPoint.catZero_embedding` and `tensor_strict_spectral_comparison`, proves Lemma 6.2 (Ptolemy) and the quadrilateral inequality directly from `OAI`'s `HasCATZeroSegments`, and proves Corollary 6.3 (\(c^2 \leq a^2 + b^2\)) and Theorem 7.4 (\(\Lambda Q^{13} \leq P^{14}\)) unconditionally for every four-party `SpectralPoint k (Fin 4)`. Also pins OpenAI's Euclidean plane spectral point `OAI.Hierarchy.HasSpectralFlat.plane` (`OAI/Hierarchy/Flat.lean:34`).
-- **Standalone Lean 4.34.1 Suite (`CrownJewel1.lean` — 34 declarations checked in `lean_check.stdout`):** Covers Lemma 7.1 (sharp \(13/14\) minimum and unique \(3:4:5\) minimizer), the contrasting \(7/8\) triangle-inequality-only floor (unique \(1:2:3\) minimizer and strict gap \(13/14 - 7/8 = 3/56 > 0\)), Proposition 7.3, Theorem 7.4, Corollary 7.5, finite-\(q\) strict separation on the \(3 \times 4\) rectangle (\(W(S)=7\)), combinatorial equality of merged edge-count profiles across all six pair mergers and cut signatures across all seven bipartitions (while tensor-level local-permutation equivalence rests on Propositions 3.3 and 3.5 together with the entry-by-entry Python checks), asymmetric \((2,3,5)\) chain rank injectivity breaking all 23 non-identity party permutations, and Proposition 11.1 (Buneman tree-metric indistinguishability).
-- **Exact Python verification (`verify_crown_jewel_1.py`, 0 bare asserts, `PYTHONOPTIMIZE=1`-safe):** Entry-for-entry verification of all 6 pair mergers for \(U_q, V_q\) and \(U'_q, V'_q\) with the harmonized \(E_{AB}(2)E_{BC}(3)E_{CD}(5)\) chain (up to 65,610 nonzero entries at \(q=3\), singleton ranks `[162, 486, 1215, 405]`), exact rational (`Fraction`) Schmidt spectra across all 7 bipartitions, full \(S_4\) checks, 107,957-point grid verification of Lemma 7.1, 3,660-point verification of Theorem 7.4, Corollary 7.5 bounds, and 8 quartet-tree checks for Proposition 11.1.
-- **Scope boundary:** The operational conversion-rate lower bounds (Eqs. 7.19–7.20, strict lower half of Eq. 2.8, and eventual \(S^{14n} \geq T^{13n+1}\)) are kernel-verified end-to-end in Lean `v4.34.1` directly on `OAI` tensors. The Euclidean rectangle upper bound (invoking OpenAI's Theorem 1.1), sharp limiting equality \(13/14\), and vanishing-error LOCC rate one (Theorem 10.1) remain analytic paper proofs independently audited across three models.
+- **Direct `OAI` CAT(0) Bridge (`CrownJewel1OAIBridge.lean` — 6 local theorems and 2 upstream checks in `lean_oai_bridge.stdout`):** Verifies `#print axioms` on `OAI.Computability.VPVNP.WireTensor.SpectralPoint.catZero_embedding` and `tensor_strict_spectral_comparison`, proves Lemma 6.2 (Ptolemy) and the quadrilateral inequality directly from `OAI`'s `HasCATZeroSegments`, and proves Corollary 6.3 (\(c^2 \leq a^2 + b^2\)) and Theorem 7.4 (\(\Lambda Q^{13} \leq P^{14}\)) unconditionally for every four-party `SpectralPoint k (Fin 4)`.
+- **Standalone Lean 4.34.1 Suite (`CrownJewel1.lean` — 34 declarations checked in `lean_check.stdout`):** Covers Lemma 7.1 (sharp \(13/14\) minimum and unique \(3:4:5\) minimizer), the contrasting \(7/8\) triangle-inequality-only floor (unique \(1:2:3\) minimizer and strict gap \(13/14 - 7/8 = 3/56 > 0\)), Proposition 7.3, Theorem 7.4, the scalar bounds used in Corollary 7.5, finite-\(q\) strict separation on the \(3 \times 4\) rectangle (\(W(S)=7\)), combinatorial equality of merged edge-count profiles across all six pair mergers and cut signatures across all seven bipartitions (while tensor-level local-permutation equivalence rests on Propositions 3.3 and 3.5 together with the entry-by-entry Python checks), injectivity of the asymmetric chain rank multipliers \((2,6,15,5)\) breaking all 23 non-identity party permutations, and Proposition 11.1 (Buneman tree-metric indistinguishability).
+- **Python verification.** The standard-library script `verify_crown_jewel_1.py` checks all six mergers entry by entry for both pairs at \(q=2,3\), with up to 65,610 nonzero entries and singleton ranks \((162,486,1215,405)\) at \(q=3\) for the primed pair. It computes rational squared Schmidt spectra across all seven cuts and checks the action of \(S_4\) on edge profiles and ranks. The 107,957-point grid, 3,660 samples for Theorem 7.4, Corollary 7.5 examples and eight quartet-tree tests use floating-point arithmetic.
+- **Scope.** The operational restriction bounds and limits use the constructed `OAI` tensors. The full basis-permutation and Schmidt-spectrum arguments in Section 3, the permutation argument in Section 9 and the approximate LOCC result over \(\mathbb C\) in Section 10 are paper proofs. The README gives separate commands for checking stored receipts and rebuilding the Lean modules.
+
+## A.4b. Machine-checked upper bounds, uniform gap bounds and necessary copy counts (v1.1.0)
+
+Fix a field \(k\) and an integer \(q\ge2\). Consider the two directions within each of \((U_q,V_q)\) and \((U'_q,V'_q)\) with fixed party labels.
+
+1. **Rectangle bounds.** `SiteBridge.lean` transfers normalized `SiteTensor` evaluations to `WireTensor.SpectralPoint`. Given `OAI.Hierarchy.HasSpectralFlat k 2`, `Rectangle.lean` verifies the five hypotheses of `flatDiagonalLaw` and computes the normalized mean width \(W=3+4=7\) from the sum of two orthogonal segments. `Upper.lean` proves (8.6) in both directions and (8.14)–(8.15), including strictness below one.
+
+2. **Uniform gap bounds.** With \(A=A_q\) and \(B=B_q\) from Section 8.3, the identity
+   \[
+   4q^{24/7}B-A^2=q^{40/7}(4q^{6/7}-1)>0
+   \]
+   and \(B\ge q^4\) give \(A^{14}<2^{14}B^{13}\). The two chain factors satisfy \(1\le g_+\le g_-\le6\) since \(g_-^7=10^4\cdot3^3=270000<6^7\). Set \(D=2^{14}=16384\) for the unprimed pair and \(D=6\cdot2^{14}=98304\) for the primed pair. Using (7.19)–(7.20) and \(90\le q^7\) for the lower bound, `RectangleRate.finite` in `Gap.lean` gives
+   \[
+   0<\frac{\log\Lambda}{182}\le\left(R_k-\frac{13}{14}\right)\log q<\frac{\log D}{56},
+   \qquad R_k<1.
+   \]
+   The constants are independent of the field. `RectangleRate.limits` proves all four limits as \(q\to\infty\).
+
+3. **Necessary copy counts.** For integers \(n\ge1\) and \(d\ge0\), a restriction \(S_q^{14n}\ge T_q^{13n+d}\) implies \(R_k\ge13/14+d/(14n)\). Hence `RectangleRate.block_thresholds` in `Threshold.lean` gives
+   \[
+   q^{4d}<D^n.
+   \]
+   For \(d=1\), `RectangleRate.quantifier_order` combines the eventual common threshold at each fixed \(k,q\) with exclusion in all four directions whenever \(q^4\ge98304^n\). For any \(d\ge1\) the same exclusion follows from \(q^{4d}\ge q^4\). Thus no eventual threshold works uniformly in \(q\).
+
+4. **Unconditional results.** `SharpTarget.Result k` restates the four upper bounds, limits and necessary copy-count inequalities using the upstream tensor operations and the supremum in (2.1). In `UnconditionalUpperClose.lean`, `SharpTarget.unconditional_result` applies `SharpTarget.check` to `OAI.Hierarchy.HasSpectralFlat.plane k` from the pinned `OAI/Hierarchy/Flat.lean`. The explicit gap bounds in item 2 and the quantifier statement in item 3 are separate theorems. Applying `RectangleRate.finite` and `RectangleRate.quantifier_order` to the same plane proof discharges their geometric premise over every field.
 
 ## A.5. Open mathematical questions
 

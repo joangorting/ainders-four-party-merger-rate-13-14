@@ -7,7 +7,7 @@ authors:
     given-names: "Anders"
     affiliation: "Ainders Math Lab (ainders.dk)"
   - name: "Ainders Math Lab (with Joan, Astra, Anton & Gemini)"
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-14"
 license: MIT
 keywords:

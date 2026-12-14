@@ -1,7 +1,8 @@
 /-
   CrownJewel1.lean — Formal verification of the core geometric, algebraic,
   and combinatorial theorems for Crown Jewel 1:
-  "Four-Party Entanglement Indistinguishable Under Every Proper Grouping (13/14)".
+  "Four-party tensors indistinguishable under every proper grouping have limiting
+  asymptotic conversion rate 13/14".
 
   Toolchain: Lean 4 v4.34.1 + Mathlib v4.34.1 (isolated harness).
   Zero `sorry`, standard axioms only (`#print axioms` checked at end of file).
