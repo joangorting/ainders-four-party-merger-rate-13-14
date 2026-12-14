@@ -1,0 +1,932 @@
+{
+  "tensor_verifications": {
+    "U_V_q2": {
+      "q": 2,
+      "asymmetric": false,
+      "num_nonzeros": 192,
+      "local_dims": [
+        24,
+        24,
+        24,
+        24
+      ],
+      "single_party_ranks": [
+        24,
+        24,
+        24,
+        24
+      ],
+      "rank_preserving_S4_perms": [
+        "ABCD",
+        "ABDC",
+        "ACBD",
+        "ACDB",
+        "ADBC",
+        "ADCB",
+        "BACD",
+        "BADC",
+        "BCAD",
+        "BCDA",
+        "BDAC",
+        "BDCA",
+        "CABD",
+        "CADB",
+        "CBAD",
+        "CBDA",
+        "CDAB",
+        "CDBA",
+        "DABC",
+        "DACB",
+        "DBAC",
+        "DBCA",
+        "DCAB",
+        "DCBA"
+      ],
+      "mergers_6_of_6_pass": true,
+      "bipartitions_7_of_7_pass": true,
+      "bipartition_spectra": {
+        "A|BCD": {
+          "rank": 24,
+          "total_norm_sq": 192,
+          "tr_G2_unnorm": 1536,
+          "spectrum": {
+            "1/24": 24
+          }
+        },
+        "B|ACD": {
+          "rank": 24,
+          "total_norm_sq": 192,
+          "tr_G2_unnorm": 1536,
+          "spectrum": {
+            "1/24": 24
+          }
+        },
+        "C|ABD": {
+          "rank": 24,
+          "total_norm_sq": 192,
+          "tr_G2_unnorm": 1536,
+          "spectrum": {
+            "1/24": 24
+          }
+        },
+        "D|ABC": {
+          "rank": 24,
+          "total_norm_sq": 192,
+          "tr_G2_unnorm": 1536,
+          "spectrum": {
+            "1/24": 24
+          }
+        },
+        "AB|CD": {
+          "rank": 84,
+          "total_norm_sq": 192,
+          "tr_G2_unnorm": 1344,
+          "spectrum": {
+            "1/12": 4,
+            "1/48": 16,
+            "1/192": 64
+          }
+        },
+        "AC|BD": {
+          "rank": 84,
+          "total_norm_sq": 192,
+          "tr_G2_unnorm": 1344,
+          "spectrum": {
+            "1/12": 4,
+            "1/48": 16,
+            "1/192": 64
+          }
+        },
+        "AD|BC": {
+          "rank": 84,
+          "total_norm_sq": 192,
+          "tr_G2_unnorm": 1344,
+          "spectrum": {
+            "1/12": 4,
+            "1/48": 16,
+            "1/192": 64
+          }
+        }
+      },
+      "mergers": {
+        "AB": {
+          "entry_by_entry_exact_match": true,
+          "full_space_bijection_verified": true,
+          "summand_map": {
+            "0": 2,
+            "1": 1,
+            "2": 0
+          },
+          "reg_perms": {
+            "merged": {
+              "0": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                0
+              ],
+              "1": [
+                0,
+                4,
+                2,
+                3,
+                1,
+                5
+              ],
+              "2": [
+                4,
+                5,
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            "w": {
+              "0": [
+                1,
+                2,
+                0
+              ],
+              "1": [
+                0,
+                1,
+                2
+              ],
+              "2": [
+                1,
+                2,
+                0
+              ]
+            },
+            "z": {
+              "0": [
+                1,
+                2,
+                0
+              ],
+              "1": [
+                0,
+                1,
+                2
+              ],
+              "2": [
+                1,
+                2,
+                0
+              ]
+            }
+          }
+        },
+        "AC": {
+          "entry_by_entry_exact_match": true,
+          "full_space_bijection_verified": true,
+          "summand_map": {
+            "0": 0,
+            "1": 2,
+            "2": 1
+          },
+          "reg_perms": {
+            "merged": {
+              "0": [
+                0,
+                4,
+                2,
+                3,
+                1,
+                5
+              ],
+              "1": [
+                4,
+                5,
+                0,
+                1,
+                2,
+                3
+              ],
+              "2": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                0
+              ]
+            },
+            "w": {
+              "0": [
+                0,
+                1,
+                2
+              ],
+              "1": [
+                1,
+                2,
+                0
+              ],
+              "2": [
+                1,
+                2,
+                0
+              ]
+            },
+            "z": {
+              "0": [
+                0,
+                1,
+                2
+              ],
+              "1": [
+                1,
+                2,
+                0
+              ],
+              "2": [
+                1,
+                2,
+                0
+              ]
+            }
+          }
+        },
+        "AD": {
+          "entry_by_entry_exact_match": true,
+          "full_space_bijection_verified": true,
+          "summand_map": {
+            "0": 1,
+            "1": 0,
+            "2": 2
+          },
+          "reg_perms": {
+            "merged": {
+              "0": [
+                4,
+                5,
+                0,
+                1,
+                2,
+                3
+              ],
+              "1": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                0
+              ],
+              "2": [
+                0,
+                4,
+                2,
+                3,
+                1,
+                5
+              ]
+            },
+            "w": {
+              "0": [
+                1,
+                2,
+                0
+              ],
+              "1": [
+                1,
+                2,
+                0
+              ],
+              "2": [
+                0,
+                1,
+                2
+              ]
+            },
+            "z": {
+              "0": [
+                1,
+                2,
+                0
+              ],
+              "1": [
+                1,
+                2,
+                0
+              ],
+              "2": [
+                0,
+                1,
+                2
+              ]
+            }
+          }
+        },
+        "BC": {
+          "entry_by_entry_exact_match": true,
+          "full_space_bijection_verified": true,
+          "summand_map": {
+            "0": 1,
+            "1": 0,
+            "2": 2
+          },
+          "reg_perms": {
+            "merged": {
+              "0": [
+                4,
+                5,
+                0,
+                1,
+                2,
+                3
+              ],
+              "1": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                0
+              ],
+              "2": [
+                0,
+                4,
+                2,
+                3,
+                1,
+                5
+              ]
+            },
+            "w": {
+              "0": [
+                1,
+                2,
+                0
+              ],
+              "1": [
+                1,
+                2,
+                0
+              ],
+              "2": [
+                0,
+                1,
+                2
+              ]
+            },
+            "z": {
+              "0": [
+                1,
+                2,
+                0
+              ],
+              "1": [
+                1,
+                2,
+                0
+              ],
+              "2": [
+                0,
+                1,
+                2
+              ]
+            }
+          }
+        },
+        "BD": {
+          "entry_by_entry_exact_match": true,
+          "full_space_bijection_verified": true,
+          "summand_map": {
+            "0": 0,
+            "1": 2,
+            "2": 1
+          },
+          "reg_perms": {
+            "merged": {
+              "0": [
+                0,
+                4,
+                2,
+                3,
+                1,
+                5
+              ],
+              "1": [
+                4,
+                5,
+                0,
+                1,
+                2,
+                3
+              ],
+              "2": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                0
+              ]
+            },
+            "w": {
+              "0": [
+                0,
+                1,
+                2
+              ],
+              "1": [
+                1,
+                2,
+                0
+              ],
+              "2": [
+                1,
+                2,
+                0
+              ]
+            },
+            "z": {
+              "0": [
+                0,
+                1,
+                2
+              ],
+              "1": [
+                1,
+                2,
+                0
+              ],
+              "2": [
+                1,
+                2,
+                0
+              ]
+            }
+          }
+        },
+        "CD": {
+          "entry_by_entry_exact_match": true,
+          "full_space_bijection_verified": true,
+          "summand_map": {
+            "0": 2,
+            "1": 1,
+            "2": 0
+          },
+          "reg_perms": {
+            "merged": {
+              "0": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                0
+              ],
+              "1": [
+                0,
+                4,
+                2,
+                3,
+                1,
+                5
+              ],
+              "2": [
+                4,
+                5,
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            "w": {
+              "0": [
+                1,
+                2,
+                0
+              ],
+              "1": [
+                0,
+                1,
+                2
+              ],
+              "2": [
+                1,
+                2,
+                0
+              ]
+            },
+            "z": {
+              "0": [
+                1,
+                2,
+                0
+              ],
+              "1": [
+                0,
+                1,
+                2
+              ],
+              "2": [
+                1,
+                2,
+                0
+              ]
+            }
+          }
+        }
+      }
+    },
+    "U_V_q3": {
+      "q": 3,
+      "asymmetric": false,
+      "num_nonzeros": 2187,
+      "local_dims": [
+        81,
+        81,
+        81,
+        81
+      ],
+      "single_party_ranks": [
+        81,
+        81,
+        81,
+        81
+      ],
+      "rank_preserving_S4_perms": [
+        "ABCD",
+        "ABDC",
+        "ACBD",
+        "ACDB",
+        "ADBC",
+        "ADCB",
+        "BACD",
+        "BADC",
+        "BCAD",
+        "BCDA",
+        "BDAC",
+        "BDCA",
+        "CABD",
+        "CADB",
+        "CBAD",
+        "CBDA",
+        "CDAB",
+        "CDBA",
+        "DABC",
+        "DACB",
+        "DBAC",
+        "DBCA",
+        "DCAB",
+        "DCBA"
+      ],
+      "mergers_6_of_6_pass": true,
+      "bipartitions_7_of_7_pass": true,
+      "bipartition_spectra": {
+        "A|BCD": {
+          "rank": 81,
+          "total_norm_sq": 2187,
+          "tr_G2_unnorm": 59049,
+          "spectrum": {
+            "1/81": 81
+          }
+        },
+        "B|ACD": {
+          "rank": 81,
+          "total_norm_sq": 2187,
+          "tr_G2_unnorm": 59049,
+          "spectrum": {
+            "1/81": 81
+          }
+        },
+        "C|ABD": {
+          "rank": 81,
+          "total_norm_sq": 2187,
+          "tr_G2_unnorm": 59049,
+          "spectrum": {
+            "1/81": 81
+          }
+        },
+        "D|ABC": {
+          "rank": 81,
+          "total_norm_sq": 2187,
+          "tr_G2_unnorm": 59049,
+          "spectrum": {
+            "1/81": 81
+          }
+        },
+        "AB|CD": {
+          "rank": 819,
+          "total_norm_sq": 2187,
+          "tr_G2_unnorm": 66339,
+          "spectrum": {
+            "1/27": 9,
+            "1/243": 81,
+            "1/2187": 729
+          }
+        },
+        "AC|BD": {
+          "rank": 819,
+          "total_norm_sq": 2187,
+          "tr_G2_unnorm": 66339,
+          "spectrum": {
+            "1/27": 9,
+            "1/243": 81,
+            "1/2187": 729
+          }
+        },
+        "AD|BC": {
+          "rank": 819,
+          "total_norm_sq": 2187,
+          "tr_G2_unnorm": 66339,
+          "spectrum": {
+            "1/27": 9,
+            "1/243": 81,
+            "1/2187": 729
+          }
+        }
+      },
+      "mergers": "all_6_verified_true"
+    },
+    "U_V_asym_q2": {
+      "q": 2,
+      "asymmetric": true,
+      "num_nonzeros": 5760,
+      "local_dims": [
+        48,
+        144,
+        360,
+        120
+      ],
+      "single_party_ranks": [
+        48,
+        144,
+        360,
+        120
+      ],
+      "rank_preserving_S4_perms": [
+        "ABCD"
+      ],
+      "mergers_6_of_6_pass": true,
+      "bipartitions_7_of_7_pass": true,
+      "bipartition_spectra": {
+        "A|BCD": {
+          "rank": 48,
+          "total_norm_sq": 5760,
+          "tr_G2_unnorm": 691200,
+          "spectrum": {
+            "1/48": 48
+          }
+        },
+        "B|ACD": {
+          "rank": 144,
+          "total_norm_sq": 5760,
+          "tr_G2_unnorm": 230400,
+          "spectrum": {
+            "1/144": 144
+          }
+        },
+        "C|ABD": {
+          "rank": 360,
+          "total_norm_sq": 5760,
+          "tr_G2_unnorm": 92160,
+          "spectrum": {
+            "1/360": 360
+          }
+        },
+        "D|ABC": {
+          "rank": 120,
+          "total_norm_sq": 5760,
+          "tr_G2_unnorm": 276480,
+          "spectrum": {
+            "1/120": 120
+          }
+        },
+        "AB|CD": {
+          "rank": 252,
+          "total_norm_sq": 5760,
+          "tr_G2_unnorm": 403200,
+          "spectrum": {
+            "1/36": 12,
+            "1/144": 48,
+            "1/576": 192
+          }
+        },
+        "AC|BD": {
+          "rank": 2520,
+          "total_norm_sq": 5760,
+          "tr_G2_unnorm": 40320,
+          "spectrum": {
+            "1/360": 120,
+            "1/1440": 480,
+            "1/5760": 1920
+          }
+        },
+        "AD|BC": {
+          "rank": 840,
+          "total_norm_sq": 5760,
+          "tr_G2_unnorm": 120960,
+          "spectrum": {
+            "1/120": 40,
+            "1/480": 160,
+            "1/1920": 640
+          }
+        }
+      },
+      "mergers": "all_6_verified_true"
+    },
+    "U_V_asym_q3": {
+      "q": 3,
+      "asymmetric": true,
+      "num_nonzeros": 65610,
+      "local_dims": [
+        162,
+        486,
+        1215,
+        405
+      ],
+      "single_party_ranks": [
+        162,
+        486,
+        1215,
+        405
+      ],
+      "rank_preserving_S4_perms": [
+        "ABCD"
+      ],
+      "mergers_6_of_6_pass": true,
+      "bipartitions_7_of_7_pass": true,
+      "bipartition_spectra": {
+        "A|BCD": {
+          "rank": 162,
+          "total_norm_sq": 65610,
+          "tr_G2_unnorm": 26572050,
+          "spectrum": {
+            "1/162": 162
+          }
+        },
+        "B|ACD": {
+          "rank": 486,
+          "total_norm_sq": 65610,
+          "tr_G2_unnorm": 8857350,
+          "spectrum": {
+            "1/486": 486
+          }
+        },
+        "C|ABD": {
+          "rank": 1215,
+          "total_norm_sq": 65610,
+          "tr_G2_unnorm": 3542940,
+          "spectrum": {
+            "1/1215": 1215
+          }
+        },
+        "D|ABC": {
+          "rank": 405,
+          "total_norm_sq": 65610,
+          "tr_G2_unnorm": 10628820,
+          "spectrum": {
+            "1/405": 405
+          }
+        },
+        "AB|CD": {
+          "rank": 2457,
+          "total_norm_sq": 65610,
+          "tr_G2_unnorm": 19901700,
+          "spectrum": {
+            "1/81": 27,
+            "1/729": 243,
+            "1/6561": 2187
+          }
+        },
+        "AC|BD": {
+          "rank": 24570,
+          "total_norm_sq": 65610,
+          "tr_G2_unnorm": 1990170,
+          "spectrum": {
+            "1/810": 270,
+            "1/7290": 2430,
+            "1/65610": 21870
+          }
+        },
+        "AD|BC": {
+          "rank": 8190,
+          "total_norm_sq": 65610,
+          "tr_G2_unnorm": 5970510,
+          "spectrum": {
+            "1/270": 90,
+            "1/2430": 810,
+            "1/21870": 7290
+          }
+        }
+      },
+      "mergers": "all_6_verified_true"
+    }
+  },
+  "finite_q_spectral_table": [
+    {
+      "q": 2,
+      "logq_F_U": 5.0659393451,
+      "logq_F_V": 5.0731960821,
+      "ratio_U_over_V": 0.9985695926,
+      "ratio_Uprime_over_Vprime": 0.9990197006,
+      "gap_to_13_over_14": 0.0699981641,
+      "poly_identity_rel_err": 9.694892537570642e-15
+    },
+    {
+      "q": 3,
+      "logq_F_U": 4.5073623304,
+      "logq_F_V": 4.5248325156,
+      "ratio_U_over_V": 0.9961390427,
+      "ratio_Uprime_over_Vprime": 0.9970856336,
+      "gap_to_13_over_14": 0.0675676141,
+      "poly_identity_rel_err": 4.860901044596271e-16
+    },
+    {
+      "q": 5,
+      "logq_F_U": 4.218614205,
+      "logq_F_V": 4.2533362284,
+      "ratio_U_over_V": 0.9918365204,
+      "ratio_Uprime_over_Vprime": 0.9933945148,
+      "gap_to_13_over_14": 0.0632650919,
+      "poly_identity_rel_err": 3.8957659498921e-15
+    },
+    {
+      "q": 10,
+      "logq_F_U": 4.0444862554,
+      "logq_F_V": 4.1064965639,
+      "ratio_U_over_V": 0.9848994617,
+      "ratio_Uprime_over_Vprime": 0.9871018998,
+      "gap_to_13_over_14": 0.0563280332,
+      "poly_identity_rel_err": 2.674424428242573e-16
+    },
+    {
+      "q": 100,
+      "logq_F_U": 3.8668868872,
+      "logq_F_V": 4.0082270767,
+      "ratio_U_over_V": 0.9647374795,
+      "ratio_Uprime_over_Vprime": 0.9675738473,
+      "gap_to_13_over_14": 0.0361660509,
+      "poly_identity_rel_err": 1.4994265963888183e-16
+    },
+    {
+      "q": 10000,
+      "logq_F_U": 3.7895634472,
+      "logq_F_V": 4.0000809135,
+      "ratio_U_over_V": 0.947371698,
+      "ratio_Uprime_over_Vprime": 0.9495812915,
+      "gap_to_13_over_14": 0.0188002694,
+      "poly_identity_rel_err": null
+    },
+    {
+      "q": 1000000,
+      "logq_F_U": 3.7644576407,
+      "logq_F_V": 4.0000010418,
+      "ratio_U_over_V": 0.941114165,
+      "ratio_Uprime_over_Vprime": 0.9427858017,
+      "gap_to_13_over_14": 0.0125427365,
+      "poly_identity_rel_err": null
+    }
+  ],
+  "exact_limit_13_over_14": 0.9285714285714286,
+  "optimization_and_negative_controls": {
+    "grid_N": 1000,
+    "valid_points_checked": 107957,
+    "grid_min_ratio": 0.9285714285714287,
+    "grid_argmin": [
+      0.6,
+      0.8,
+      1.0
+    ],
+    "exact_13_over_14": 0.9285714285714286,
+    "neg_control_non_cat0_triple": [
+      "1/5",
+      "3/5",
+      "1"
+    ],
+    "neg_control_a2_plus_b2": "2/5",
+    "neg_control_ratio": "11/13",
+    "neg_control_strictly_below_13_14": true,
+    "neg_control_equilateral_diff": 0
+  },
+  "theorem_7_4_and_prop_11_1": {
+    "lambda_const": 1.6493848884661177,
+    "thm_7_4_points_checked": 3660,
+    "thm_7_4_min_log_slack": 0.9547679540807996,
+    "corollary_7_5_bounds": {
+      "q=2": {
+        "lower_bound_sym": 0.9353699187,
+        "lower_bound_primed_2_3_5": 0.9384174348
+      },
+      "q=3": {
+        "lower_bound_sym": 0.933219244,
+        "lower_bound_primed_2_3_5": 0.9362578254
+      },
+      "q=10": {
+        "lower_bound_sym": 0.9309680181,
+        "lower_bound_primed_2_3_5": 0.9332261953
+      }
+    },
+    "prop_11_1_tree_cases_checked": 8,
+    "prop_11_1_max_abs_diff": 0.0
+  }
+}

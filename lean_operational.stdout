@@ -1,0 +1,35 @@
+Lean 4.34.1
+CrownJewel1 rebuilt, receipt identical
+CrownJewel1OAIBridge rebuilt, receipt identical
+'ExactRate.value_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactRate.supply_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactRate.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactRate.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactRate.zero_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactRate.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactRate.prop_5_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CJ1Rate.chain_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CJ1Rate.betweenDiags.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CJ1Rate.betweenDiags.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CJ1Rate.betweenDiags.prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CJ1Rate.betweenDiags.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CJ1Rate.wire_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CJ1Rate.chain_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CJ1Rate.tensor_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CJ1Rate.concrete_7_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CJ1Rate.with_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CJ1Rate.directional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CJ1Rate.corollary_7_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactRate.discard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactRate.repeat_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactRate.eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CJ1Rate.strict_lower_2_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CJ1Rate.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RateTarget.equations_7_19_and_7_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+25/25 addendum checks passed
+Rejected by type mismatch at corollary_7_5 | ratio
+Rejected by type mismatch at corollary_7_5 | wire
+Rejected by type mismatch at corollary_7_5 | block
+Rejected by type mismatch at corollary_7_5 | chain
+Rejected by type mismatch at corollary_7_5 | unprimed constant
+Rejected by type mismatch at corollary_7_5 | primed factor

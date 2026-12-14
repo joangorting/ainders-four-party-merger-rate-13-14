@@ -1,0 +1,18 @@
+'OAI.Computability.VPVNP.WireTensor.SpectralPoint.catZero_embedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OAI.Computability.VPVNP.WireTensor.tensor_strict_spectral_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CrownJewel1OAIBridge.cat0_quad_of_hasCATZeroSegments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownJewel1OAIBridge.ptolemy_of_hasCATZeroSegments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownJewel1OAIBridge.matching_acute_of_hasCATZeroSegments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownJewel1OAIBridge.spectralPoint_wireDistance_matching_acute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CrownJewel1OAIBridge.spectralPoint_theorem_7_4_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CrownJewel1OAIBridge.spectralPoint_explicit_finite_q_rate_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,34 @@
+{
+  "title": "Four-party tensors indistinguishable under every proper grouping have limiting asymptotic conversion rate 13/14",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-14",
+  "description": "Explicit four-party pure-state families U_q, V_q (and symmetry-broken U'_q, V'_q with E_AB(2)E_BC(3)E_CD(5)) with identical complete Schmidt spectra across all 7 bipartitions and exact local basis-permutation equivalence under all 6 two-party mergers, yet bidirectional exact asymptotic SLOCC conversion rate strictly below 1 with sharp limit 13/14 over every field (versus 7/8 under the wire triangle inequality alone) and vanishing-error approximate LOCC rate 1 over C. Accompanied by 67 Lean 4.34.1 axiom receipts (65 new kernel-verified declarations plus 2 upstream OAI axiom checks: 34 standalone in CrownJewel1.lean, 6 new OAI CAT(0) bridge declarations + 2 upstream checks in CrownJewel1OAIBridge.lean, and 25 end-to-end operational OAI tensor-rate declarations in Rate.lean, CJ1Rate.lean, Blocks.lean, and Statement.lean proving Corollary 7.5 Eqs. 7.19-7.20 and eventual S^{14n} >= T^{13n+1} directly on constructed OAI tensors over every field and q >= 2, exclusively standard axioms) and a zero-dependency PYTHONOPTIMIZE=1-safe exact Python verification suite.",
+  "creators": [
+    {
+      "name": "Houlberg, Anders",
+      "affiliation": "Ainders (ainders.dk)"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Joan, Astra, Anton, and Gemini (Ainders Math Lab AI Research Team)",
+      "affiliation": "Ainders (ainders.dk)",
+      "type": "Researcher"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "quantum entanglement",
+    "asymptotic spectrum of tensors",
+    "CAT(0) geometry",
+    "Ptolemy inequality",
+    "SLOCC",
+    "LOCC",
+    "Lean 4",
+    "formal verification",
+    "openai-math",
+    "Ainders"
+  ],
+  "notes": "Research Lead: Anders Houlberg (Ainders, https://www.ainders.dk). AI Research Contributors: Joan (MacBook — Gemini Lead/Workers, Astra 6.3, and Fable 5.2 / Claude), Anton (Mac Studio — Gemini Lead/Workers and Astra 6.3). Publisher: Ainders (ainders.dk)."
+}
